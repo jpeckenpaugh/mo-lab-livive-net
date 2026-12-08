@@ -6,7 +6,7 @@ from typer.testing import CliRunner
 
 from modelops_lab.cli import app
 
-runner = CliRunner()
+runner = CliRunner(env={"NO_COLOR": "1"})
 
 
 def test_help_exits_zero_and_lists_every_command() -> None:
